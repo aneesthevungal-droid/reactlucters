@@ -1,0 +1,32 @@
+
+nav{
+    display: flex;
+    justify-content: space-evenly;
+    height: 50px;
+    background-color: white;
+    padding: 15px;
+    align-items: center;
+    
+}
+button{
+    border: none;
+    background-color: white;
+    font-size: 20px;
+}
+input{
+    height: 30px;
+    width: 350px;
+    border: none;
+    background-color: aliceblue;
+    padding: 20px;
+    border-radius: 10px;
+}
+.logo{
+    height: 100%;
+}
+.menu-dots{
+    height: 100%;
+}
+.menu{
+    height: 20px;
+}

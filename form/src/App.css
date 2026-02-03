@@ -1,0 +1,9 @@
+.wraper{
+  width: 200px;
+  display: flex;
+  flex-direction: column;
+}
+p{
+  margin: 0;
+  color: red;
+}

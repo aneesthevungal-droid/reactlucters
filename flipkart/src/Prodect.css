@@ -1,0 +1,30 @@
+.sp-main{
+    background-color: white;
+    margin-left: 10px;
+    margin-right: 10px;
+    padding: 10px;
+    margin-top: 10px;
+}
+.sp-bcard{
+    display: flex;
+}
+.sml-img{
+    width: 100px;
+    height: 100px;
+    border: 1px solid gray;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+.big-img{
+    width: 450px;
+    height: 550px;
+    border: 1px solid gray;
+    margin-left: 20px;
+    border-radius: 5px;
+}
+.text{
+    margin-left: 20px;
+}
+.text p{
+    font-size: 15px;
+}

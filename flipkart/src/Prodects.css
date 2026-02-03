@@ -1,0 +1,50 @@
+.prts-hed{
+    background-color: white;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: 2px;
+}
+.Filters{
+    background-color: white;
+    width: 100%;
+    padding: 15px;
+    height: fit-content;
+}
+.pr{
+    display: flex;
+    margin-top: 10px;
+    gap: 15px;
+    margin-left:10px ;
+    margin-right: 10px;
+}
+.all-p{
+    background-color: white;
+    display: flex;
+    flex-wrap: wrap;
+}
+.p-card-im{
+    width: 100px;
+}
+.card-body{
+    width: 200px;
+    border: 1px solid gray;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 5px;
+    margin-left: 50px;
+    
+}
+.cart-btn{
+    width: 30px;
+    font-size: 10px;
+    background-color: green;
+    color: white;
+    padding: 5px;
+    border-radius: 5px;
+}
+.Filters h1{
+    margin-top: 10px;
+    margin-left: 10px;
+    margin-bottom: 10px;
+}
